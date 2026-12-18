@@ -1,0 +1,17 @@
+{
+  "name": "LIT 릿리",
+  "short_name": "릿리",
+  "description": "엘아이티영어도서관 숙제 앱 - 다비다, 릿보이스, 숙제 사진",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#13281F",
+  "theme_color": "#13281F",
+  "lang": "ko",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
